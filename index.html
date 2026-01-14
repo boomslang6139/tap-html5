@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Page Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  </head>
+  <body>
+    <h1 align="center">Application Form</h1>
+    <fieldset>
+      <legend>Necessary Details</legend>
+      <form action="">
+        <table cellspacing="1" cellpadding="5">
+          <tr>
+            <td><label for="name">Name</label> &nbsp;</td>
+            <td><input type="text" name="name" id="name" required /></td>
+          </tr>
+          <tr>
+            <td><label for="init">Initials</label></td>
+            <td><input type="text" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="mailID">Mail ID</label></td>
+            <td>
+              <input
+                type="email"
+                name="mailID"
+                id="MailID"
+                placeholder="Ex: johndoe@example.com"
+                required
+              />
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="pwd">Password</label></td>
+            <td><input type="password" name="pwd" id="pwd" required /></td>
+          </tr>
+          <tr>
+            <td><label for="g">Gender</label></td>
+            <td>
+              <input type="radio" value="Male" name="g" id="g" />
+              <label for="male">Male</label>
+              <input type="radio" value="Female" name="g" />
+              <label for="Female">Female</label>
+              <input type="radio" value="Others" name="g" />
+              <label for="Others">Others</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="knownlang">Known Languages</label></td>
+            <td>
+              <input type="checkbox" value="HTML" name="l" />
+              <label for="HTML">HTML(Markup)</label>
+              <input type="checkbox" name="l" id="java" />
+              <label for="Java">Java</label>
+              <input type="checkbox" name="l" />
+              <label for="Python">Python</label>
+              <input type="checkbox" />
+              <label for="C++">C++</label>
+            </td>
+          </tr>
+
+          <tr>
+            <td><label for="dob">Date of Birth</label></td>
+            <td><input type="date" name="dob" id="dob" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="appointment">Select Appointment Timing</label></td>
+            <td><input type="time" name="app" id="app" required /></td>
+          </tr>
+
+          <tr>
+            <td><label for="Country">Country of residence</label></td>
+            <td>
+              <select name="Country" id="c">
+                <
+                <option value="India">India</option>
+                <option value="China">China</option>
+                <option value="Russia">Russia</option>
+                <option value="Uruguay">Uruguay</option>
+              </select>
+            </td>
+          </tr>
+          <tr>
+            <td><label for="Mob">Mobile Number</label></td>
+            <td>
+              <input type="tel" required />
+            </td>
+          </tr>
+          <tr>
+            <td><label for="file">Upload Resume</label></td>
+            <td><input type="file" required /></td>
+          </tr>
+          <tr>
+            <td><label for="address">Address</label></td>
+            <td>
+              <textarea name="address" id="add" rows="5" cols="47"></textarea>
+            </td>
+          </tr>
+
+          <tr>
+            <td><input type="submit" /></td>
+          </tr>
+        </table>
+      </form>
+    </fieldset>
+  </body>
+</html>
